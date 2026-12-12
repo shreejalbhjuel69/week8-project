@@ -1,7 +1,7 @@
 # Hostel Room Allocation & Maintenance Portal (HRAMP)
 
 **Course:** CSE 220 - Principles of Software Engineering
-**Team Members:** Nishant Chaudary (`nishant`), Pratyush Dhungana (`pratyush4848`), Shreejal Bhjuel (`shreejalbhjuel69`)
+**Team Members:** Nishant Chaudary (`slappy`), Pratyush Dhungana (`pratyush4848`), Shreejal Bhjuel (`shreejalbhjuel69`)
 
 ## Repository Structure
 
